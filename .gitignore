@@ -1,0 +1,52 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw and processed datasets
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# Generated data files
+*.parquet
+*.csv
+*.jsonl
+
+# Spark
+spark-warehouse/
+metastore_db/
+.checkpoint/
+checkpoints/
+**/checkpoint/
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
